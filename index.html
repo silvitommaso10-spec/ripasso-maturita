@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ripasso maturita - 2 ore</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Materie">
+        <div class="brand">
+          <span class="brand-mark">2h</span>
+          <div>
+            <h1>Ripasso maturita</h1>
+            <p>Scienze, storia, italiano</p>
+          </div>
+        </div>
+
+        <nav class="subject-list" id="subjectList"></nav>
+
+        <section class="timer-panel" aria-label="Timer di studio">
+          <div class="timer-head">
+            <span>Timer</span>
+            <strong id="timerDisplay">120:00</strong>
+          </div>
+          <div class="timer-actions">
+            <button class="icon-button" id="startTimer" type="button" aria-label="Avvia o pausa timer" title="Avvia o pausa">▶</button>
+            <button class="icon-button" id="resetTimer" type="button" aria-label="Reimposta timer" title="Reimposta">↺</button>
+          </div>
+          <div class="timer-bar" aria-hidden="true"><span id="timerBar"></span></div>
+        </section>
+      </aside>
+
+      <main class="main-panel">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow" id="subjectEyebrow"></p>
+            <h2 id="subjectTitle"></h2>
+          </div>
+          <div class="mode-tabs" id="modeTabs" role="tablist" aria-label="Modalita"></div>
+        </header>
+
+        <section class="metrics" id="metrics"></section>
+
+        <section class="content-grid" id="content"></section>
+      </main>
+    </div>
+
+    <script src="./data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
